@@ -1,0 +1,5 @@
+{
+  "name": "Serene Care",
+  "description": "A clinical sanctuary for medicine reminders and patient care management.",
+  "requestFramePermissions": ["notifications", "audio"]
+}
