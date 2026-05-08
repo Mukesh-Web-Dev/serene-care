@@ -1,4 +1,4 @@
-# Serene Care
+# Serene Care (https://mukesh-web-dev.github.io/serene-care/)
 
 A modern, clinical patient care management and medicine reminder system built with React, TypeScript, and Vite. Serene Care provides an intuitive interface for healthcare professionals to manage patient information and medication schedules.
 
